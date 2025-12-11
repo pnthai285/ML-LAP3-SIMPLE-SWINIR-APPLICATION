@@ -86,17 +86,26 @@ pip install -r requirements.txt
 - `opencv-python 4.12.0.88` - Xử lý ảnh
 - `timm 1.0.22` - Model architectures
 
-### Bước 4: Kiểm tra Models
+### Bước 4: Tải Pretrained Models ⚠️ QUAN TRỌNG
 
-Các pretrained models trong thư mục `SwinIR/model_zoo/swinir/`:
+**Do giới hạn kích thước của GitHub, models KHÔNG được push lên repository.**
 
+Bạn cần tải models về thủ công:
+
+#### Cách 1: Tự động (Khuyến nghị)
+```bash
+# Chạy script tự động download
+.\download-models.ps1
 ```
-003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth        (64.1 MB)
-005_colorDN_DFWB_s128w8_SwinIR-M_noise25.pth         (116.8 MB)
-006_CAR_DFWB_s126w7_SwinIR-M_jpeg40.pth              (97.9 MB)
-```
 
-**Lưu ý**: Hiện tại chỉ có models với noise level 25 và JPEG quality 40.
+#### Cách 2: Thủ công
+Tải 3 files sau và đặt vào `SwinIR/model_zoo/swinir/`:
+
+1. [003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth](https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth) (64.1 MB)
+2. [005_colorDN_DFWB_s128w8_SwinIR-M_noise25.pth](https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/005_colorDN_DFWB_s128w8_SwinIR-M_noise25.pth) (117.2 MB)
+3. [006_CAR_DFWB_s126w7_SwinIR-M_jpeg40.pth](https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/006_CAR_DFWB_s126w7_SwinIR-M_jpeg40.pth) (98.1 MB)
+
+📖 **Xem chi tiết**: [SwinIR/model_zoo/swinir/DOWNLOAD_MODELS.md](SwinIR/model_zoo/swinir/DOWNLOAD_MODELS.md)
 
 ### Bước 5: Chạy Ứng dụng
 

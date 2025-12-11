@@ -35,10 +35,9 @@ venv.bak/
 instance/
 .webassets-cache
 
-# PyTorch
+# PyTorch Models (Too large for GitHub - download separately)
 *.pth
 *.pt
-!SwinIR/model_zoo/swinir/*.pth
 
 # IDE
 .vscode/
